@@ -23,7 +23,7 @@ def _poly_fitter(w_in: np.ndarray, inv: np.ndarray, poly_pars: np.ndarray) -> No
     while providing necessary inverse matrix.
     """
     poly_pars[:] = np.nan
-    
+
     if contains_nan(w_in):
         return
 
