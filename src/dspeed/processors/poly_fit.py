@@ -22,6 +22,8 @@ def _poly_fitter(w_in: np.ndarray, inv: np.ndarray, poly_pars: np.ndarray) -> No
     """Helper function that fits w_in to order `len(poly_pars)-1` polynomial,
     while providing necessary inverse matrix.
     """
+    poly_pars[:] = np.nan
+    
     if contains_nan(w_in):
         return
 
